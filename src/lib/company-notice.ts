@@ -7,7 +7,7 @@ export const COMPANY_REGISTRATION_NUMBER = "202603277981 (PG0594995-P)";
 
 /** The line shown in every footer. The caller passes the current year, so a page that renders on request never goes stale. */
 export function copyrightNotice(year: number): string {
-  return `© ${year} ${COMPANY_NAME} (${COMPANY_REGISTRATION_NUMBER}). Hak cipta terpelihara.`;
+  return `© ${year} ${COMPANY_NAME}. Hak cipta terpelihara.`;
 }
 
 /**
@@ -21,5 +21,5 @@ export const PARTNER_REGISTERED_ADDRESS = "PT 189B-190B, Aras 1, Jalan Kelochor,
 
 /** Who owns and runs Jalin, in one sentence, with both registration numbers. Shown in the footer of every page. */
 export function ownershipNotice(): string {
-  return `Jalin dimiliki dan diuruskan oleh ${COMPANY_NAME} (No. pendaftaran SSM: ${COMPANY_REGISTRATION_NUMBER}) dan ${PARTNER_NAME} (No. pendaftaran SSM: ${PARTNER_REGISTRATION_NUMBER}).`;
+  return `Jalin dimiliki dan diuruskan oleh ${COMPANY_NAME} (${COMPANY_REGISTRATION_NUMBER}) dan ${PARTNER_NAME} (${PARTNER_REGISTRATION_NUMBER}).`;
 }
